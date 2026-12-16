@@ -50,7 +50,7 @@ public sealed class MessageClient
             accessToken,
             () => _kiota.Bulk_update_conversation.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -79,7 +79,7 @@ public sealed class MessageClient
             {
                 cfg.QueryParameters.Offset = offset;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -138,7 +138,7 @@ public sealed class MessageClient
             {
                 cfg.QueryParameters.StartTime = startTime;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -156,7 +156,7 @@ public sealed class MessageClient
             accessToken,
             () => _kiota.Send_message.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -176,6 +176,6 @@ public sealed class MessageClient
             accessToken,
             () => _kiota.Update_conversation.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 }

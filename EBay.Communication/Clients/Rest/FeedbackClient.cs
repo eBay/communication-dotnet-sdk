@@ -69,7 +69,7 @@ public sealed class FeedbackClient
             {
                 cfg.QueryParameters.Sort = sort;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -131,7 +131,7 @@ public sealed class FeedbackClient
             {
                 cfg.QueryParameters.TransactionId = transactionId;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -156,7 +156,7 @@ public sealed class FeedbackClient
             accessToken,
             () => _kiota.Feedback.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -177,7 +177,7 @@ public sealed class FeedbackClient
         {
             cfg.QueryParameters.Filter = filter;
             cfg.QueryParameters.UserId = userId;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -200,6 +200,6 @@ public sealed class FeedbackClient
             accessToken,
             () => _kiota.Respond_to_feedback.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 }
