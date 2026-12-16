@@ -46,7 +46,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Config.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -62,7 +62,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Config.PutAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -87,7 +87,7 @@ public sealed class NotificationClient
             {
                 cfg.QueryParameters.Limit = limit;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -107,7 +107,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Destination.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -123,7 +123,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Destination[destinationId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -141,7 +141,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Destination[destinationId].PutAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -159,7 +159,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Destination[destinationId].DeleteAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -178,7 +178,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Public_key[publicKeyId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -204,7 +204,7 @@ public sealed class NotificationClient
             {
                 cfg.QueryParameters.Limit = limit;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -223,7 +223,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Subscription.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -243,7 +243,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Subscription[subscriptionId].Filter.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -261,7 +261,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Subscription[subscriptionId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -280,7 +280,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Subscription[subscriptionId].PutAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -296,7 +296,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Subscription[subscriptionId].DeleteAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -315,7 +315,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Subscription[subscriptionId].Filter[filterId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -333,7 +333,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Subscription[subscriptionId].Filter[filterId].DeleteAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -349,7 +349,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Subscription[subscriptionId].Disable.PostAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -365,7 +365,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Subscription[subscriptionId].Enable.PostAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -383,7 +383,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Subscription[subscriptionId].Test.PostAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -403,7 +403,7 @@ public sealed class NotificationClient
             accessToken,
             () => _kiota.Topic[topicId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -430,6 +430,6 @@ public sealed class NotificationClient
             {
                 cfg.QueryParameters.Limit = limit;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 }
