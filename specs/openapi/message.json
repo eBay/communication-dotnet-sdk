@@ -66,28 +66,34 @@
             "description": "Bad Request",
             "x-response-codes": {
               "errors": {
-                "355007": {
-                  "domain": "API_MESSAGE",
-                  "category": "REQUEST",
-                  "description": "Invalid or unrecognized conversation_id value."
-                },
                 "355001": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
                   "description": "Invalid conversationStatus value. Please see documentation for valid values."
                 },
-                "355019": {
-                  "domain": "API_MESSAGE",
-                  "category": "REQUEST",
-                  "description": "The number of conversations for batch update exceeds the limit. A maximum of {maximumConversationAllowedCount} conversations is allowed per request."
-                },
                 "355002": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
                   "description": "Invalid conversationType value. Please see documentation for valid values."
+                },
+                "355007": {
+                  "domain": "API_MESSAGE",
+                  "category": "REQUEST",
+                  "description": "Invalid or unrecognized conversation_id value."
+                },
+                "355019": {
+                  "domain": "API_MESSAGE",
+                  "category": "REQUEST",
+                  "description": "The number of conversations for batch update exceeds the limit. A maximum of {maximumConversationAllowedCount} conversations is allowed per request."
                 }
               }
             }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "403": {
+            "description": "Forbidden"
           },
           "500": {
             "description": "Internal Server Error",
@@ -100,12 +106,6 @@
                 }
               }
             }
-          },
-          "401": {
-            "description": "Unauthorized"
-          },
-          "403": {
-            "description": "Forbidden"
           }
         },
         "security": [
@@ -173,32 +173,20 @@
             "description": "Bad Request",
             "x-response-codes": {
               "errors": {
-                "355009": {
+                "355007": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
-                  "description": "Invalid limit. The limit value must be a positive integer value that does not exceed {maximumAllowedLimitNumber}."
+                  "description": "Invalid or unrecognized conversation_id value."
                 },
                 "355008": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
                   "description": "Invalid offset. The offset value must be a positive integer value and synchronized up with the limit value. If the limit value is 20, value offset values would be 0, 20, 40, etc."
                 },
-                "355007": {
+                "355009": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
-                  "description": "Invalid or unrecognized conversation_id value."
-                }
-              }
-            }
-          },
-          "500": {
-            "description": "Internal Server Error",
-            "x-response-codes": {
-              "errors": {
-                "335000": {
-                  "domain": "API_MESSAGE",
-                  "category": "APPLICATION",
-                  "description": "Internal server error encountered. If this problem persists, contact the eBay Developers Program for support."
+                  "description": "Invalid limit. The limit value must be a positive integer value that does not exceed {maximumAllowedLimitNumber}."
                 }
               }
             }
@@ -211,6 +199,18 @@
           },
           "404": {
             "description": "Not Found"
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "x-response-codes": {
+              "errors": {
+                "335000": {
+                  "domain": "API_MESSAGE",
+                  "category": "APPLICATION",
+                  "description": "Internal server error encountered. If this problem persists, contact the eBay Developers Program for support."
+                }
+              }
+            }
           }
         },
         "security": [
@@ -323,72 +323,60 @@
             "description": "Bad Request",
             "x-response-codes": {
               "errors": {
-                "355009": {
-                  "domain": "API_MESSAGE",
-                  "category": "REQUEST",
-                  "description": "Invalid limit. The limit value must be a positive integer value that does not exceed {maximumAllowedLimitNumber}"
-                },
-                "355008": {
-                  "domain": "API_MESSAGE",
-                  "category": "REQUEST",
-                  "description": "Invalid offset. The offset value must be a positive integer value and synchronized up with the limit value. If the limit value is 20, value offset values would be 0, 20, 40, etc."
-                },
-                "355005": {
-                  "domain": "API_MESSAGE",
-                  "category": "REQUEST",
-                  "description": "Invalid date format used for one or both date filters. Please use ISO 8601 dates with UTC offset."
-                },
-                "355004": {
-                  "domain": "API_MESSAGE",
-                  "category": "REQUEST",
-                  "description": "The start_time must be an earlier date than end_time."
-                },
-                "355006": {
-                  "domain": "API_MESSAGE",
-                  "category": "REQUEST",
-                  "description": "Invalid or unrecognized other_party_username value."
-                },
-                "355022": {
-                  "domain": "API_MESSAGE",
-                  "category": "REQUEST",
-                  "description": "The parameter reference_type is required whenever reference_id is provided."
-                },
                 "355001": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
                   "description": "Invalid conversation_status value. Please see documentation for valid values."
                 },
-                "355017": {
+                "355002": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
-                  "description": "The required conversation_type query parameter is either missing or has an invalid value. Please include this parameter and use a supported value."
-                },
-                "355016": {
-                  "domain": "API_MESSAGE",
-                  "category": "REQUEST",
-                  "description": "Invalid reference_id. The reference_id value must be a positive integer value."
+                  "description": "Invalid conversation_type value. Please see documentation for valid values."
                 },
                 "355003": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
                   "description": "Invalid reference_type value. Please see documentation for valid values."
                 },
-                "355002": {
+                "355004": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
-                  "description": "Invalid conversation_type value. Please see documentation for valid values."
-                }
-              }
-            }
-          },
-          "500": {
-            "description": "Internal Server Error",
-            "x-response-codes": {
-              "errors": {
-                "335000": {
+                  "description": "The start_time must be an earlier date than end_time."
+                },
+                "355005": {
                   "domain": "API_MESSAGE",
-                  "category": "APPLICATION",
-                  "description": "Internal server error encountered. If this problem persists, contact the eBay Developers Program for support."
+                  "category": "REQUEST",
+                  "description": "Invalid date format used for one or both date filters. Please use ISO 8601 dates with UTC offset."
+                },
+                "355006": {
+                  "domain": "API_MESSAGE",
+                  "category": "REQUEST",
+                  "description": "Invalid or unrecognized other_party_username value."
+                },
+                "355008": {
+                  "domain": "API_MESSAGE",
+                  "category": "REQUEST",
+                  "description": "Invalid offset. The offset value must be a positive integer value and synchronized up with the limit value. If the limit value is 20, value offset values would be 0, 20, 40, etc."
+                },
+                "355009": {
+                  "domain": "API_MESSAGE",
+                  "category": "REQUEST",
+                  "description": "Invalid limit. The limit value must be a positive integer value that does not exceed {maximumAllowedLimitNumber}"
+                },
+                "355016": {
+                  "domain": "API_MESSAGE",
+                  "category": "REQUEST",
+                  "description": "Invalid reference_id. The reference_id value must be a positive integer value."
+                },
+                "355017": {
+                  "domain": "API_MESSAGE",
+                  "category": "REQUEST",
+                  "description": "The required conversation_type query parameter is either missing or has an invalid value. Please include this parameter and use a supported value."
+                },
+                "355022": {
+                  "domain": "API_MESSAGE",
+                  "category": "REQUEST",
+                  "description": "The parameter reference_type is required whenever reference_id is provided."
                 }
               }
             }
@@ -401,6 +389,18 @@
           },
           "404": {
             "description": "Not Found"
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "x-response-codes": {
+              "errors": {
+                "335000": {
+                  "domain": "API_MESSAGE",
+                  "category": "APPLICATION",
+                  "description": "Internal server error encountered. If this problem persists, contact the eBay Developers Program for support."
+                }
+              }
+            }
           }
         },
         "security": [
@@ -451,45 +451,50 @@
             "description": "Bad Request",
             "x-response-codes": {
               "errors": {
-                "355013": {
+                "355003": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
-                  "description": "The messageText string exceeds the maximum character threshold of {maximumMessageTextAllowedLength}. Please modify the message text to meet this requirement."
+                  "description": "Invalid referenceType value. Please see documentation for valid values."
                 },
-                "355012": {
+                "355006": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
-                  "description": "All fields under messageMedia are required. Please add missing field(s)."
+                  "description": "Invalid or unrecognized otherPartyUsername value."
                 },
-                "355015": {
+                "355007": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
-                  "description": "Please pass message text or upload one or more media attachments."
-                },
-                "355014": {
-                  "domain": "API_MESSAGE",
-                  "category": "REQUEST",
-                  "description": "Invalid mediaUrl. Please see documentation."
-                },
-                "355011": {
-                  "domain": "API_MESSAGE",
-                  "category": "REQUEST",
-                  "description": "Invalid mediaType value. Please see documentation for valid values."
+                  "description": "Invalid or unrecognized conversation_id value."
                 },
                 "355010": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
                   "description": "The maximum amount of media that may be sent is {maximumMediaAllowedCount}. Please reduce the number of media in the messageMedia array to {maximumMediaAllowedCount} and try again."
                 },
-                "355021": {
+                "355011": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
-                  "description": "All fields under reference are required. Please add missing field(s)."
+                  "description": "Invalid mediaType value. Please see documentation for valid values."
                 },
-                "355020": {
+                "355012": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
-                  "description": "The referenceId is invalid. No listing can be found for this referenceId."
+                  "description": "All fields under messageMedia are required. Please add missing field(s)."
+                },
+                "355013": {
+                  "domain": "API_MESSAGE",
+                  "category": "REQUEST",
+                  "description": "The messageText string exceeds the maximum character threshold of {maximumMessageTextAllowedLength}. Please modify the message text to meet this requirement."
+                },
+                "355014": {
+                  "domain": "API_MESSAGE",
+                  "category": "REQUEST",
+                  "description": "Invalid mediaUrl. Please see documentation."
+                },
+                "355015": {
+                  "domain": "API_MESSAGE",
+                  "category": "REQUEST",
+                  "description": "Please pass message text or upload one or more media attachments."
                 },
                 "355016": {
                   "domain": "API_MESSAGE",
@@ -501,23 +506,24 @@
                   "category": "REQUEST",
                   "description": "conversationId and otherPartyUsername cannot both be empty."
                 },
-                "355007": {
+                "355020": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
-                  "description": "Invalid or unrecognized conversation_id value."
+                  "description": "The referenceId is invalid. No listing can be found for this referenceId."
                 },
-                "355006": {
+                "355021": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
-                  "description": "Invalid or unrecognized otherPartyUsername value."
-                },
-                "355003": {
-                  "domain": "API_MESSAGE",
-                  "category": "REQUEST",
-                  "description": "Invalid referenceType value. Please see documentation for valid values."
+                  "description": "All fields under reference are required. Please add missing field(s)."
                 }
               }
             }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "403": {
+            "description": "Forbidden"
           },
           "500": {
             "description": "Internal Server Error",
@@ -530,12 +536,6 @@
                 }
               }
             }
-          },
-          "401": {
-            "description": "Unauthorized"
-          },
-          "403": {
-            "description": "Forbidden"
           }
         },
         "security": [
@@ -572,15 +572,13 @@
           "required": false
         },
         "responses": {
+          "204": {
+            "description": "No Content"
+          },
           "400": {
             "description": "Bad Request",
             "x-response-codes": {
               "errors": {
-                "355007": {
-                  "domain": "API_MESSAGE",
-                  "category": "REQUEST",
-                  "description": "Invalid or unrecognized conversation_id value."
-                },
                 "355001": {
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
@@ -590,9 +588,20 @@
                   "domain": "API_MESSAGE",
                   "category": "REQUEST",
                   "description": "Invalid conversationType value. Please see documentation for valid values."
+                },
+                "355007": {
+                  "domain": "API_MESSAGE",
+                  "category": "REQUEST",
+                  "description": "Invalid or unrecognized conversation_id value."
                 }
               }
             }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "403": {
+            "description": "Forbidden"
           },
           "500": {
             "description": "Internal Server Error",
@@ -605,15 +614,6 @@
                 }
               }
             }
-          },
-          "401": {
-            "description": "Unauthorized"
-          },
-          "204": {
-            "description": "No Content"
-          },
-          "403": {
-            "description": "Forbidden"
           }
         },
         "security": [
@@ -991,7 +991,7 @@
           },
           "mediaType": {
             "type": "string",
-            "description": "The type of media attached to the message.<br><br><strong>Valid values:</strong><ul><li><code>IMAGE</code></li><li><code>PDF</code></li><li><code>DOC</code></li><li><code>TXT</code></li></ul>"
+            "description": "The type of media attached to the message.<br><br><strong>Valid value:</strong><ul><li><code>IMAGE</code></li></ul>Supported image formats include <code>.png</code>, <code>.jpg</code>, etc."
           },
           "mediaUrl": {
             "type": "string",

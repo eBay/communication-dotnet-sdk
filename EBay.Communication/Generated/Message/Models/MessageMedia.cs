@@ -37,7 +37,7 @@ namespace EBay.Communication.Generated.Message.Models
 #else
         public string MediaName { get; set; }
 #endif
-        /// <summary>The type of media attached to the message.&lt;br&gt;&lt;br&gt;&lt;strong&gt;Valid values:&lt;/strong&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;IMAGE&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;DOC&lt;/code&gt;&lt;/li&gt;&lt;li&gt;&lt;code&gt;TXT&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;</summary>
+        /// <summary>The type of media attached to the message.&lt;br&gt;&lt;br&gt;&lt;strong&gt;Valid value:&lt;/strong&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;IMAGE&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;Supported image formats include &lt;code&gt;.png&lt;/code&gt;, &lt;code&gt;.jpg&lt;/code&gt;, etc.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? MediaType { get; set; }
