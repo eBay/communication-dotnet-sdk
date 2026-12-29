@@ -7,7 +7,13 @@ Leave and respond to feedback, exchange messages with buyers, and subscribe to e
 
 ## Installation
 
-The package `EBay.Communication` is not on nuget.org yet. Reference the project, or build the package and add it to a local feed:
+Install from [NuGet](https://www.nuget.org/packages/EBay.Communication):
+
+```bash
+dotnet add package EBay.Communication
+```
+
+Or build from source:
 
 ```bash
 dotnet pack EBay.Communication -c Release -o artifacts/packages
