@@ -17,7 +17,7 @@ using System.Runtime.Serialization;
 using System;
 namespace EBay.Communication.Generated.Feedback.Models
 {
-    /// <summary>This enumerated value indicates the user&apos;s role in the feedback  (&lt;code&gt;BUYER&lt;/code&gt; or &lt;code&gt;SELLER&lt;/code&gt;).</summary>
+    /// <summary>This enumerated value indicates the user&apos;s role in the transaction (&lt;code&gt;BUYER&lt;/code&gt; or &lt;code&gt;SELLER&lt;/code&gt;).</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum UserRoleEnum
     {

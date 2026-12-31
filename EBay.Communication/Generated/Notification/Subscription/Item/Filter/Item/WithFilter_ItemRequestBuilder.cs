@@ -48,7 +48,7 @@ namespace EBay.Communication.Generated.Notification.Subscription.Item.Filter.Ite
         {
         }
         /// <summary>
-        /// This method allows applications to disable the active filter on a subscription, so that a new subscription filter may be added.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; Subscription filters in &lt;code&gt;PENDING&lt;/code&gt; status can not be disabled. However, a new filter can be created instead with the &lt;a href=&quot;/develop/api/sell/notification_api#sell-notification_api-subscription-createsubscriptionfilter&quot;&gt;createSubscriptionFilter&lt;/a&gt;  method and this new filter will override the &lt;code&gt;PENDING&lt;/code&gt; filter.&lt;/span&gt;
+        /// This method allows applications to disable the active filter on a subscription, so that a new subscription filter may be added.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; Subscription filters in &lt;code&gt;PENDING&lt;/code&gt; status cannot be disabled. However, a new filter can be created instead with the &lt;a href=&quot;/develop/api/sell/notification_api#sell-notification_api-subscription-createsubscriptionfilter&quot;&gt;createSubscriptionFilter&lt;/a&gt;  method and this new filter will override the &lt;code&gt;PENDING&lt;/code&gt; filter.&lt;/span&gt;
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -105,7 +105,7 @@ namespace EBay.Communication.Generated.Notification.Subscription.Item.Filter.Ite
             return await RequestAdapter.SendAsync<global::EBay.Communication.Generated.Notification.Models.SubscriptionFilter>(requestInfo, global::EBay.Communication.Generated.Notification.Models.SubscriptionFilter.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// This method allows applications to disable the active filter on a subscription, so that a new subscription filter may be added.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; Subscription filters in &lt;code&gt;PENDING&lt;/code&gt; status can not be disabled. However, a new filter can be created instead with the &lt;a href=&quot;/develop/api/sell/notification_api#sell-notification_api-subscription-createsubscriptionfilter&quot;&gt;createSubscriptionFilter&lt;/a&gt;  method and this new filter will override the &lt;code&gt;PENDING&lt;/code&gt; filter.&lt;/span&gt;
+        /// This method allows applications to disable the active filter on a subscription, so that a new subscription filter may be added.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; Subscription filters in &lt;code&gt;PENDING&lt;/code&gt; status cannot be disabled. However, a new filter can be created instead with the &lt;a href=&quot;/develop/api/sell/notification_api#sell-notification_api-subscription-createsubscriptionfilter&quot;&gt;createSubscriptionFilter&lt;/a&gt;  method and this new filter will override the &lt;code&gt;PENDING&lt;/code&gt; filter.&lt;/span&gt;
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

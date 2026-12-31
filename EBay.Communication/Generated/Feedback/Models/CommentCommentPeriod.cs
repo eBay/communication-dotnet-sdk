@@ -22,7 +22,7 @@ using System;
 namespace EBay.Communication.Generated.Feedback.Models
 {
     /// <summary>
-    /// This type provides fields that descrbes timing associated with the comment.
+    /// This type provides fields that describe timing associated with the comment.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class CommentCommentPeriod : IAdditionalDataHolder, IParsable

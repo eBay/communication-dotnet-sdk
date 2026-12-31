@@ -17,7 +17,7 @@ using System.Runtime.Serialization;
 using System;
 namespace EBay.Communication.Generated.Feedback.Models
 {
-    /// <summary>This enumerated value indicates the type of rating that is tracked for the seller. All of the metadata returned under each node for the &lt;strong&gt;ratingTemplates&lt;/strong&gt; array will apply to this rating type. For example, the value &lt;code&gt;OVERALL_EXPERIENCE&lt;/code&gt; indicates the rating is for the overall transaction experience.</summary>
+    /// <summary>This enumerated value indicates the type of rating (for example, &lt;code&gt;OVERALL_EXPERIENCE&lt;/code&gt;, &lt;code&gt;DSR_ITEM_AS_DESCRIBED&lt;/code&gt;).</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum FeedbackRatingTypeEnum
     {

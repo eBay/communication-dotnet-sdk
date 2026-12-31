@@ -37,7 +37,7 @@ namespace EBay.Communication.Generated.Feedback.Models
 #else
         public global::EBay.Communication.Generated.Feedback.Models.ItemsAwaitingFeedbackCount ItemsAwaitingFeedbackCount { get; set; }
 #endif
-        /// <summary>This array contains the details for each line item awaiting feedback. An empty array is returned if no line items are awaiting feedback or that match the filter criteria.</summary>
+        /// <summary>This array contains the details for each line item awaiting feedback. An empty array is returned if no line items are awaiting feedback or none match the filter criteria.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.Communication.Generated.Feedback.Models.AwaitingFeedback>? LineItems { get; set; }

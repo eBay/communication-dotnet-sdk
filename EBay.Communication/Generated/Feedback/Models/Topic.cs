@@ -45,7 +45,7 @@ namespace EBay.Communication.Generated.Feedback.Models
 #else
         public string FineTopic { get; set; }
 #endif
-        /// <summary>This array lists any text snippets, phrases, or examples from the feedback that supports the detected topic.</summary>
+        /// <summary>This array lists any text snippets, phrases, or examples from the feedback that support the detected topic.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? HighlightedTexts { get; set; }
