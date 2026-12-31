@@ -29,7 +29,7 @@ namespace EBay.Communication.Generated.Message.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The date,  in ISO 8601 format, the message was received.</summary>
+        /// <summary>The date, in ISO 8601 format, on which the message was received.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? CreatedDate { get; set; }

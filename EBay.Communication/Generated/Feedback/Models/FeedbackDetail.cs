@@ -29,7 +29,7 @@ namespace EBay.Communication.Generated.Feedback.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>If the returned value is &lt;code&gt;true&lt;/code&gt;, feedback was generated and added automatically by eBay. If a seller has a feedback score 10 or less, eBay automatically leaves feedback. The buyer can choose to override the eBay feedback and leave feedback of their own. &lt;br&gt;&lt;p&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;span style=&quot;color:#004680&quot;&gt;&lt;strong&gt;Note: &lt;/strong&gt;Detailed Seller Ratings (DSRs) are not provided by eBay, only a predefined comment and a positive rating.&lt;/span&gt;&lt;/p&gt;</summary>
+        /// <summary>If the returned value is &lt;code&gt;true&lt;/code&gt;, feedback was generated and added automatically by eBay. If a seller has a feedback score of 10 or less, eBay automatically leaves feedback. The buyer can choose to override the eBay feedback and leave feedback of their own. &lt;br&gt;&lt;p&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;span style=&quot;color:#004680&quot;&gt;&lt;strong&gt;Note: &lt;/strong&gt;Detailed Seller Ratings (DSRs) are not provided by eBay, only a predefined comment and a positive rating.&lt;/span&gt;&lt;/p&gt;</summary>
         public bool? AutomatedFeedback { get; set; }
         /// <summary>This enumerated value indicates the type of feedback: &lt;code&gt;POSITIVE&lt;/code&gt;, &lt;code&gt;NEUTRAL&lt;/code&gt;, &lt;code&gt;NEGATIVE&lt;/code&gt;. &lt;br&gt;&lt;p&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;span style=&quot;color:#004680&quot;&gt;&lt;strong&gt;Note: &lt;/strong&gt;Sellers can only leave positive feedback for buyers.&lt;/span&gt;&lt;/p&gt;</summary>
         public global::EBay.Communication.Generated.Feedback.Models.FeedbackRatingValuesEnum? CommentType { get; set; }
@@ -67,7 +67,7 @@ namespace EBay.Communication.Generated.Feedback.Models
 #else
         public string FeedbackId { get; set; }
 #endif
-        /// <summary>This array contains a list of ratings attached to feedback.&lt;br&gt;&lt;p&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;span style=&quot;color:#004680&quot;&gt;&lt;strong&gt;Note: &lt;/strong&gt;This array only applies to buyers feedback for sellers (sellers can only give positive feedback to buyers).&lt;/span&gt;&lt;/p&gt;</summary>
+        /// <summary>This array contains a list of ratings attached to feedback.&lt;br&gt;&lt;p&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;span style=&quot;color:#004680&quot;&gt;&lt;strong&gt;Note: &lt;/strong&gt;This array only applies to buyers&apos; feedback for sellers (sellers can only give positive feedback to buyers).&lt;/span&gt;&lt;/p&gt;</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.Communication.Generated.Feedback.Models.FeedbackRating>? FeedbackRatings { get; set; }

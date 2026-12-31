@@ -29,7 +29,7 @@ namespace EBay.Communication.Generated.Feedback.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>An integer representing the number of occurrences for a specific feedback rating &lt;strong&gt;value&lt;/strong&gt;. For example, for the &lt;code&gt;POSITIVE&lt;/code&gt; &lt;strong&gt;value&lt;/strong&gt;, a &lt;code&gt;3&lt;/code&gt; returned as the &lt;strong&gt;count&lt;/strong&gt; represents three positive ratings were returned.</summary>
+        /// <summary>An integer representing the number of occurrences for a specific feedback rating &lt;strong&gt;value&lt;/strong&gt;. For example, for the &lt;code&gt;POSITIVE&lt;/code&gt; &lt;strong&gt;value&lt;/strong&gt;, a &lt;code&gt;3&lt;/code&gt; returned as the &lt;strong&gt;count&lt;/strong&gt; indicates that three positive ratings were returned.</summary>
         public int? Count { get; set; }
         /// <summary>A string indicating the specific feedback rating value. Supported values include &lt;code&gt;POSITIVE&lt;/code&gt;, &lt;code&gt;NEUTRAL&lt;/code&gt;, &lt;code&gt;NEGATIVE&lt;/code&gt;, &lt;code&gt;1&lt;/code&gt;, &lt;code&gt;2&lt;/code&gt;, &lt;code&gt;3&lt;/code&gt;, &lt;code&gt;4&lt;/code&gt;, and &lt;code&gt;5&lt;/code&gt;.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

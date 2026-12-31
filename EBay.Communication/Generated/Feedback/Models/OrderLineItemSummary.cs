@@ -69,7 +69,7 @@ namespace EBay.Communication.Generated.Feedback.Models
 #else
         public string OrderLineItemId { get; set; }
 #endif
-        /// <summary>This container indicates if the time since the item was bought on eBay is less than, more than, or equal to 90 days</summary>
+        /// <summary>This container indicates if the time since the item was bought on eBay is less than, more than, or equal to 90 days.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.Communication.Generated.Feedback.Models.TransactionPeriod? TransactionPeriod { get; set; }

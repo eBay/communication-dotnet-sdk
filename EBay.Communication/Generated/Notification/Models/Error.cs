@@ -48,7 +48,7 @@ namespace EBay.Communication.Generated.Notification.Models
 #endif
         /// <summary>A unique number to identify the error.</summary>
         public int? ErrorId { get; set; }
-        /// <summary>An array of request elements most closely associated to the error.</summary>
+        /// <summary>An array of request elements most closely associated with the error.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? InputRefIds { get; set; }
@@ -74,7 +74,7 @@ namespace EBay.Communication.Generated.Notification.Models
 #else
         public string MessageEscaped { get; set; }
 #endif
-        /// <summary>An array of request elements most closely associated to the error.</summary>
+        /// <summary>An array of request elements most closely associated with the error.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? OutputRefIds { get; set; }
@@ -82,7 +82,7 @@ namespace EBay.Communication.Generated.Notification.Models
 #else
         public List<string> OutputRefIds { get; set; }
 #endif
-        /// <summary>An array of name/value pairs that describe details the error condition. These are useful when multiple errors are returned.</summary>
+        /// <summary>An array of name/value pairs that describe details of the error condition. These are useful when multiple errors are returned.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.Communication.Generated.Notification.Models.ErrorParameter>? Parameters { get; set; }

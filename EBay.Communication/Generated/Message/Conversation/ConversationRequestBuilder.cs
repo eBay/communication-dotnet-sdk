@@ -33,7 +33,7 @@ namespace EBay.Communication.Generated.Message.Conversation
     public partial class ConversationRequestBuilder : BaseRequestBuilder
     {
         /// <summary>Gets an item from the EBay.Communication.Generated.Message.conversation.item collection</summary>
-        /// <param name="position">This path parameters specify the unique identifier of the conversation that is to be retrieved.&lt;br&gt;&lt;br&gt;Use the &lt;a href=&quot;/develop/api/sell/message_api#sell-message_api-conversation-getconversations&quot;&gt;getConversations&lt;/a&gt; method to retrieve conversation ID values.</param>
+        /// <param name="position">This path parameter specifies the unique identifier of the conversation that is to be retrieved.&lt;br&gt;&lt;br&gt;Use the &lt;a href=&quot;/develop/api/sell/message_api#sell-message_api-conversation-getconversations&quot;&gt;getConversations&lt;/a&gt; method to retrieve conversation ID values.</param>
         /// <returns>A <see cref="global::EBay.Communication.Generated.Message.Conversation.Item.WithConversation_ItemRequestBuilder"/></returns>
         public global::EBay.Communication.Generated.Message.Conversation.Item.WithConversation_ItemRequestBuilder this[string position]
         {

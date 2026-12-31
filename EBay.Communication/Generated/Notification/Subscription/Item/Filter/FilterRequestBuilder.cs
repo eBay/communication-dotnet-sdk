@@ -33,7 +33,7 @@ namespace EBay.Communication.Generated.Notification.Subscription.Item.Filter
     public partial class FilterRequestBuilder : BaseRequestBuilder
     {
         /// <summary>Gets an item from the EBay.Communication.Generated.Notification.subscription.item.filter.item collection</summary>
-        /// <param name="position">The unique identifier of the subscription filter.  Filter ID values, if configured for a subscription, will be shown in the &lt;b&gt;subscriptions.filterId&lt;/b&gt; field in &lt;b&gt;getSubscription&lt;/b&gt; and &lt;b&gt;getSubscription&lt;/b&gt; responses. The filter ID value is also returned in the Location response header when a filter is created with &lt;b&gt;createSubscriptionFilter&lt;/b&gt;.</param>
+        /// <param name="position">The unique identifier of the subscription filter.  Filter ID values, if configured for a subscription, will be shown in the &lt;b&gt;subscriptions.filterId&lt;/b&gt; field in &lt;b&gt;getSubscription&lt;/b&gt; and &lt;b&gt;getSubscriptions&lt;/b&gt; responses. The filter ID value is also returned in the Location response header when a filter is created with &lt;b&gt;createSubscriptionFilter&lt;/b&gt;.</param>
         /// <returns>A <see cref="global::EBay.Communication.Generated.Notification.Subscription.Item.Filter.Item.WithFilter_ItemRequestBuilder"/></returns>
         public global::EBay.Communication.Generated.Notification.Subscription.Item.Filter.Item.WithFilter_ItemRequestBuilder this[string position]
         {

@@ -92,7 +92,7 @@ public sealed class NotificationClient
 
     /// <summary>
     /// This method allows applications to create a destination. A destination is an endpoint that receives HTTP push notifications.
-    /// A single destination for all topics is valid, as is individual destinations for each topic.
+    /// A single destination for all topics is valid, as are individual destinations for each topic.
     /// To update a destination, use the <see href="https://developer.ebay.com/develop/api/sell/notification_api#sell-notification_api-destination-updatedestination">updateDestination</see> call.
     /// The destination created will need to be referenced while creating or updating a subscription to a topic.
     /// <b>Note:</b> The destination should be created and ready to respond with the expected <b>challengeResponse</b> for the endpoint to be registered successfully. See the <see href="https://developer.ebay.com/develop/guides/sell/sell-communications-guide#retrievingeBaynotifications">Communications Guide</see> for more information.
@@ -165,7 +165,7 @@ public sealed class NotificationClient
     /// <summary>
     /// This method allows users to retrieve a public key using a specified key ID. The public key that is returned in the response payload is used to process and validate eBay notifications.
     /// The public key ID, which is a required request parameter for this method, is retrieved from the Base64-encoded <b>X-EBAY-SIGNATURE</b> header that is included in the eBay notification.
-    /// Important! "&gt;<b>Important!</b> The retrieved public key value should be cached for a temporary — but reasonable — amount of time (e.g., one-hour is recommended.) This key should not be requested for every notification since doing so can result in exceeding <see href="https://developer.ebay.com/develop/apis/api-call-limits">API call limits</see> if a large number of notification requests is received.
+    /// Important! "&gt;<b>Important!</b> The retrieved public key value should be cached for a temporary — but reasonable — amount of time (e.g., one hour is recommended). This key should not be requested for every notification since doing so can result in exceeding <see href="https://developer.ebay.com/develop/apis/api-call-limits">API call limits</see> if a large number of notification requests is received.
     /// <b>Note:</b> For more details about how to process eBay push notifications and validate notification message payloads, see the <see href="https://developer.ebay.com/develop/guides-v2/sell-communications-guide#overview">Communications Guide</see>.
     /// </summary>
     public Task<PublicKey?> GetPublicKeyAsync(
@@ -267,7 +267,7 @@ public sealed class NotificationClient
     /// <summary>
     /// This method allows applications to update a subscription. Subscriptions allow applications to express interest in notifications and keep receiving the information relevant to their business.
     /// <b>Note:</b> This call returns an error if an application is not authorized to subscribe to a topic.
-    /// You can pause and restart a subscription. See the <see href="https://developer.ebay.com/develop/api/sell/notification_api#sell-notification_api-subscription-disablesubscription">disableSubscription</see> and <see href="https://developer.ebay.com/develop/api/sell/notification_api#sell-notification_api-subscription-enablesubscription">enableSubscription</see>methods.
+    /// You can pause and restart a subscription. See the <see href="https://developer.ebay.com/develop/api/sell/notification_api#sell-notification_api-subscription-disablesubscription">disableSubscription</see> and <see href="https://developer.ebay.com/develop/api/sell/notification_api#sell-notification_api-subscription-enablesubscription">enableSubscription</see> methods.
     /// </summary>
     public Task UpdateSubscriptionAsync(
         string subscriptionId,
@@ -320,7 +320,7 @@ public sealed class NotificationClient
 
     /// <summary>
     /// This method allows applications to disable the active filter on a subscription, so that a new subscription filter may be added.
-    /// <b>Note:</b> Subscription filters in <c>PENDING</c> status can not be disabled. However, a new filter can be created instead with the <see href="https://developer.ebay.com/develop/api/sell/notification_api#sell-notification_api-subscription-createsubscriptionfilter">createSubscriptionFilter</see> method and this new filter will override the <c>PENDING</c> filter.
+    /// <b>Note:</b> Subscription filters in <c>PENDING</c> status cannot be disabled. However, a new filter can be created instead with the <see href="https://developer.ebay.com/develop/api/sell/notification_api#sell-notification_api-subscription-createsubscriptionfilter">createSubscriptionFilter</see> method and this new filter will override the <c>PENDING</c> filter.
     /// </summary>
     public Task DeleteSubscriptionFilterAsync(
         string filterId,
